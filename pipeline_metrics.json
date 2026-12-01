@@ -1,0 +1,151 @@
+{
+    "Linear_Regression": {
+        "R2_Score": 0.4979896893071918,
+        "MAE": 0.3663343718286141,
+        "MSE": 0.2680339238102407,
+        "RMSE": 0.5177199279632191
+    },
+    "Logistic_Regression": {
+        "Model": "Logistic Regression",
+        "Accuracy": 0.9962416883492339,
+        "Precision": 0.995346131471786,
+        "Recall": 0.9895893580104106,
+        "F1_Score": 0.9924593967517401,
+        "Confusion_Matrix": [
+            [
+                5181,
+                8
+            ],
+            [
+                18,
+                1711
+            ]
+        ],
+        "Report": {
+            "0": {
+                "precision": 0.996537795729948,
+                "recall": 0.9984582771246868,
+                "f1-score": 0.9974971120523681,
+                "support": 5189.0
+            },
+            "1": {
+                "precision": 0.995346131471786,
+                "recall": 0.9895893580104106,
+                "f1-score": 0.9924593967517401,
+                "support": 1729.0
+            },
+            "accuracy": 0.9962416883492339,
+            "macro avg": {
+                "precision": 0.9959419636008671,
+                "recall": 0.9940238175675487,
+                "f1-score": 0.9949782544020541,
+                "support": 6918.0
+            },
+            "weighted avg": {
+                "precision": 0.9962399657932087,
+                "recall": 0.9962416883492339,
+                "f1-score": 0.9962380473292133,
+                "support": 6918.0
+            }
+        }
+    },
+    "SVM": {
+        "Model": "Support Vector Machine",
+        "Accuracy": 0.9840994507082972,
+        "Precision": 0.9747800586510263,
+        "Recall": 0.9612492770387507,
+        "F1_Score": 0.9679673849737915,
+        "Confusion_Matrix": [
+            [
+                5146,
+                43
+            ],
+            [
+                67,
+                1662
+            ]
+        ],
+        "Report": {
+            "0": {
+                "precision": 0.98714751582582,
+                "recall": 0.9917132395451917,
+                "f1-score": 0.9894251105556624,
+                "support": 5189.0
+            },
+            "1": {
+                "precision": 0.9747800586510263,
+                "recall": 0.9612492770387507,
+                "f1-score": 0.9679673849737915,
+                "support": 1729.0
+            },
+            "accuracy": 0.9840994507082972,
+            "macro avg": {
+                "precision": 0.9809637872384231,
+                "recall": 0.9764812582919713,
+                "f1-score": 0.978696247764727,
+                "support": 6918.0
+            },
+            "weighted avg": {
+                "precision": 0.9840565453928599,
+                "recall": 0.9840994507082972,
+                "f1-score": 0.9840622300221189,
+                "support": 6918.0
+            }
+        }
+    },
+    "Neural_Network": {
+        "R2_Score": 0.5574901840369756,
+        "MAE": 0.3338586934237497,
+        "MSE": 0.23626535107103747,
+        "RMSE": 0.48607134360198345
+    },
+    "Anomaly_Detection": {
+        "Method": "Isolation Forest (Machine Learning)",
+        "Contamination_Rate": 0.03,
+        "Total_Records": 34589,
+        "Normal_Records": 33551,
+        "Anomaly_Records": 1038,
+        "Anomaly_Percentage": 3.0009540605394776,
+        "Explanation": "Isolation Forest isolates anomalies by randomly selecting a feature and split value. Data points with shorter path lengths in the ensemble trees are marked as anomalous patterns (3.0% expected contamination)."
+    },
+    "Monthly_Billing": {
+        "Units_Consumed_kWh": 850.75,
+        "Energy_Charge": 6682.08,
+        "Fixed_Charge": 60.0,
+        "Tax_Percentage": 5.0,
+        "Tax_Amount": 337.1,
+        "Total_Bill": 7079.18,
+        "Currency": "\u20b9",
+        "Slab_Breakdown": [
+            {
+                "Slab_Range": "1 - 100 kWh",
+                "Units": 100,
+                "Rate": 4.5,
+                "Amount": 450.0
+            },
+            {
+                "Slab_Range": "101 - 300 kWh",
+                "Units": 200,
+                "Rate": 6.5,
+                "Amount": 1300.0
+            },
+            {
+                "Slab_Range": "301 - 500 kWh",
+                "Units": 200,
+                "Rate": 8.0,
+                "Amount": 1600.0
+            },
+            {
+                "Slab_Range": "501 - Above kWh",
+                "Units": 350.75,
+                "Rate": 9.5,
+                "Amount": 3332.08
+            }
+        ]
+    },
+    "Theft_Audit": {
+        "Normal_Count": 5371,
+        "Warning_Count": 1083,
+        "High_Suspicion_Count": 459
+    }
+}
